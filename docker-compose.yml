@@ -1,0 +1,11 @@
+services:
+  serial-reader:
+    build: .
+    container_name: SMNA
+    restart: unless-stopped
+    devices:
+      - "/dev/ttyAMA0:/dev/ttyAMA0"
+    privileged: true
+    volumes:
+      - /dev:/dev
+    
